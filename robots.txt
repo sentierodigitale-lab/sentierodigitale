@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://sentierodigitale.it/sitemap.xml
 
+Disallow: /natale/
